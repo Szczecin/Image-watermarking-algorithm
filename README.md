@@ -517,3 +517,7 @@ https://blog.csdn.net/hfutdog/article/details/82351549
 [9]. 图像的傅里叶变换与图像的能量分布——再探
 
 https://blog.csdn.net/denghecsdn/article/details/78906126
+
+## 许可
+
+本仓库代码以 MIT 许可发布，见 [LICENSE](LICENSE)。
